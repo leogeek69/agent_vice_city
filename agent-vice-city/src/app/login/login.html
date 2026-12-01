@@ -1,0 +1,16 @@
+<main>
+    <form (ngSubmit)="seConnecter()">
+        <label for="email-form-con">Email</label>
+        <input type="email" id="email-form-con" name="email" [(ngModel)]="email" required>
+
+        <label for="motDePasse-form">Mot de passe</label>
+        <input type="password" id="motDePasse-form" name="MDP" [(ngModel)]="motDePasse" required>
+
+        @if (erreur) {
+          <p style="color: red; font-size: 13px;">Identifiants incorrects</p>
+        }
+
+        <button type="submit">Connexion</button>
+        <button type="reset">Supprimer</button>
+    </form>
+</main>

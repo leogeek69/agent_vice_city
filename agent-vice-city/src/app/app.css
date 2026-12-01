@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo_VC {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo_accueil {
+    width: 50px; 
+    height: auto;
+    border-radius: 8px;
+}
+
+.texte_logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.vc_logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #7d6c6c;
+}
+
+.texte_logo p {
+    font-size: 9px;
+    color: #7d6c6c;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #7d6c6c;
+    font-size: 15px;
+}
+
+nav a.actif {
+    font-weight: bold;
+    color: #7d6c6c;
+}
+
