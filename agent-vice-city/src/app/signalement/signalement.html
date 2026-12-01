@@ -1,1 +1,31 @@
-<h1>Slaut</h1>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signalement</title>
+</head>
+
+<body>
+    <header>
+  <h1>Liste des signalements</h1>
+</header>
+
+<div class="accordeon">
+  @for (item of signalements(); track item.id) {
+    <details name="faq">
+      <summary>{{ item.categorie }} - {{ item.adresse }}</summary>
+      <div class="contenu">
+        <p>{{ item.description }}</p>
+        <small>Statut : {{ item.statut }} | Criticité : {{ item.criticite }}</small>
+      </div>
+    </details>
+  }
+</div>
+
+
+
+</body>
+
+</html>

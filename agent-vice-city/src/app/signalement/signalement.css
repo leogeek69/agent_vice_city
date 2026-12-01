@@ -1,0 +1,25 @@
+.accordeon {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+details {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+summary {
+  padding: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: #f8f8f8;
+}
+
+.contenu {
+  padding: 1rem;
+  border-top: 1px solid #ccc;
+}
