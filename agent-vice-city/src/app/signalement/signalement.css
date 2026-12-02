@@ -23,3 +23,10 @@ summary {
   padding: 1rem;
   border-top: 1px solid #ccc;
 }
+
+/* Descend le titre sous le header fixe et l'aligne avec l'accordéon */
+h1 {
+  max-width: 600px;
+  margin: 6rem auto 1.5rem; /* 6rem (96px) en haut pour passer sous le header fixe */
+  font-family: sans-serif;
+}

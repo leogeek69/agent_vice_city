@@ -19,15 +19,25 @@
     </div>
 
     <nav>
-      <a href="" class="actif">Accueil</a>
-      <a href="../signalement/signalement.html">Les signalements</a>
-      <a href="">Comment ça marche</a>
-      <a href="../connexion/connexion.html">Agent Connexion</a>
+      <a routerLink="/accueil" class="actif">Accueil</a>
+      <a routerLink="/signalement">Les signalements</a>
+      <a routerLink="/comment-ca-marche">Comment ça marche</a>
+
+      @if (auth.estConnecte()) {
+      <a (click)="seDeconnecter()" style="cursor: pointer;">Déconnexion</a>
+      } @else {
+      <!-- Remplacez "/" par le path exact de LoginComponent dans app.routes.ts -->
+      <a routerLink="/">Agent Connexion</a>
+      }
+
     </nav>
   </header>
+
   <router-outlet></router-outlet>
-    <footer>
+
+  <footer>
   </footer>
+
 </body>
 
 </html>
